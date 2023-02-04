@@ -8,7 +8,7 @@ $ gcloud beta emulators firestore start --project=pname --host-port 0.0.0.0:8000
 $ git clone git@github.com:go-generalize/volcago.git
 $ cd volcago
 $ make bootstrap
-$ export PATH="$PATH:`pwd`/bin"
+$ export PATH="$PATH:$PWD/bin"
 $ make gen_samples
 $ make test TEST_OPT='-tags="emulator"
 ```
