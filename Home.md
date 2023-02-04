@@ -27,5 +27,7 @@ Troubleshooting
 $ find . -type f -name \*_gen.go -delete
 $ make build
 $ go generate ./...
+# generated _gen.go ...etc
 $ go generate ./...
+# generated mock
 ```
